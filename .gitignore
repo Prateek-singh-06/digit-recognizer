@@ -1,2 +1,6 @@
 /data
 /weights
+/.venv
+.venv
+/_pycache_
+_pycache_
